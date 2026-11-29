@@ -38,8 +38,8 @@ fun main() {
 
 <p align="center">
   <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/OS-Arch%20Linux-1793d1?logo=archlinux&logoColor=white" alt="Arch Linux"></a>
-  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Code%20Time-2%2C055%20hrs-f2c35c?logo=wakatime&logoColor=white" alt="Code Time"></a>
-  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Spotify-5%2C325%20hrs-1db954?logo=spotify&logoColor=white" alt="Spotify"></a>
+  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Code%20Time-2%2C067%20hrs-f2c35c?logo=wakatime&logoColor=white" alt="Code Time"></a>
+  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Spotify-5%2C330%20hrs-1db954?logo=spotify&logoColor=white" alt="Spotify"></a>
 </p>
 
 ```
@@ -49,46 +49,46 @@ fun main() {
                   -`                     pu94x@xoarch
                  .o+`                    ────────────
                 `ooo/                    OS              Arch Linux x86_64
-               `+oooo:                   Host            xoarch (212h 12m / 30D)
+               `+oooo:                   Host            xoarch (214h 23m / 30D)
               `+oooooo:                  Terminal        kitty (fish)
-              -+oooooo+:                 Editors         Antigravity (164h 13m · 77.4%)
-            `/:-:++oooo+:                                Claude Code (27h 04m · 12.8%)
-           `/++++/+++++++:                               OpenCode (12h 44m · 6.0%)
+              -+oooooo+:                 Editors         Antigravity (163h 54m · 76.5%)
+            `/:-:++oooo+:                                Claude Code (29h 59m · 14.0%)
+           `/++++/+++++++:                               OpenCode (12h 28m · 5.8%)
           `/++++++++++++++:              WM              Hyprland (Wayland) [riced]
          `/+++ooooooooooooo/`            Uptime          Since 2020 (tracked since 21st 2022)
         ./ooosssso++osssssso+`           ────────────────────────────────────────────────────────────────
        .oossssso-````/ossssss+`          30D Runtime
-      -osssssso.      :ssssssso.           QML                 62h 36m  [########################]  29.5%
-     :osssssss/        osssso+++.          AgentOps*           43h 50m  [#################-------]  20.7%
-    /ossssssss/        +ssssooo/-          Markdown            19h 58m  [########----------------]   9.4%
-  `/ossssso+/:-        -:/+osssso+-        Python              18h 00m  [#######-----------------]   8.5%
- `+sso+:-`                 `.-/+oso:       Text                 7h 19m  [###---------------------]   3.5%
+      -osssssso.      :ssssssso.           QML                 58h 36m  [########################]  27.3%
+     :osssssss/        osssso+++.          AgentOps*           52h 37m  [######################--]  24.5%
+    /ossssssss/        +ssssooo/-          Markdown            17h 22m  [#######-----------------]   8.1%
+  `/ossssso+/:-        -:/+osssso+-        Python              17h 15m  [#######-----------------]   8.1%
+ `+sso+:-`                 `.-/+oso:       Text                 7h 31m  [###---------------------]   3.5%
 `++:.                           `-/+/    ────────────────────────────────────────────────────────────────
 .`                                 `/    AI Orchestration · 30D
-                                           Gemini          62.4k lines  [########################]  81.1%
-                                           DeepSeek         6.4k lines  [##----------------------]   8.3%
-                                           Tencent Hy       4.0k lines  [##----------------------]   5.2%
-                                           Total           76.9k lines  ·  total generated
-                                           Tokens          239.59M      ·  215.77M input / 23.81M output
+                                           Gemini          60.4k lines  [########################]  80.5%
+                                           DeepSeek         5.6k lines  [##----------------------]   7.4%
+                                           Tencent Hy       4.0k lines  [##----------------------]   5.3%
+                                           Total           75.1k lines  ·  total generated
+                                           Tokens          234.65M      ·  211.19M input / 23.45M output
                                          ────────────────────────────────────────────────────────────────
                                          All-Time
-                                           Commits              6,123+  ·  164 (30D) · 50.0% night commits
-                                           Repos              31 repos  ·  6 pub   · 25 priv   · 97.8 MiB
+                                           Commits              6,155+  ·  197 (30D) · 48.7% night commits
+                                           Repos              31 repos  ·  6 pub   · 25 priv   · 98.3 MiB
                                            LeetCode          91 solved  ·  77 Easy · 12 Medium ·   2 Hard
                                            Stack Overflow      471 rep  ·  1 Gold  · 5 Silver  · 8 Bronze
-                                           Spotify           5,325 hrs  ·  91,598 streams
+                                           Spotify           5,330 hrs  ·  91,668 streams
                                          ────────────────────────────────────────────────────────────────
                                            *scripting, device tuning, ricing & agent tasks
 ```
 
 ---
 
-> *"Programming is the ultimate field for someone who likes to tinker."*  — Ray Ozzie
+> *"Experience is the name everyone gives to their mistakes."*  — Oscar Wilde
 
 ---
 
 <p align="center">
-  <code>sync: 2026-11-28 08:51 IST</code> &nbsp;·&nbsp; <code>next: ~08:51 IST</code><br>
+  <code>sync: 2026-11-29 07:46 IST</code> &nbsp;·&nbsp; <code>next: ~07:46 IST</code><br>
   <sub>Metrics reflect a fraction of total activity across tracked environments.<br>
   Copyright © 2020 - 2026 | Aditya Prasad S</sub><br><br>
   <a href="https://a.devh.in" rel="nofollow"><img alt="Hits" src="https://da.gd/track0" width="94"></a>
