@@ -49,48 +49,48 @@ fun main() {
                   -`                     pu94x@xoarch
                  .o+`                    ────────────
                 `ooo/                    OS              Arch Linux x86_64
-               `+oooo:                   Host            xoarch (216h 48m / 30D)
+               `+oooo:                   Host            xoarch (209h 04m / 30D)
               `+oooooo:                  Terminal        kitty (fish)
-              -+oooooo+:                 Editors         Antigravity (137h 37m · 63.5%)
-            `/:-:++oooo+:                                Claude Code (56h 09m · 25.9%)
-           `/++++/+++++++:                               OpenCode (14h 39m · 6.8%)
+              -+oooooo+:                 Editors         Antigravity (131h 12m · 62.8%)
+            `/:-:++oooo+:                                Claude Code (56h 09m · 26.9%)
+           `/++++/+++++++:                               OpenCode (13h 48m · 6.6%)
           `/++++++++++++++:              WM              Hyprland (Wayland) [riced]
          `/+++ooooooooooooo/`            Uptime          Since 2020 (tracked since 21st 2022)
         ./ooosssso++osssssso+`           ────────────────────────────────────────────────────────────────
        .oossssso-````/ossssss+`          30D Runtime
-      -osssssso.      :ssssssso.           AgentOps*           72h 58m  [########################]  33.7%
-     :osssssss/        osssso+++.          QML                 27h 23m  [#########---------------]  12.6%
-    /ossssssss/        +ssssooo/-          JavaScript          20h 10m  [#######-----------------]   9.3%
-  `/ossssso+/:-        -:/+osssso+-        Markdown            16h 13m  [#####-------------------]   7.5%
- `+sso+:-`                 `.-/+oso:       Python              10h 00m  [###---------------------]   4.6%
+      -osssssso.      :ssssssso.           AgentOps*           74h 40m  [########################]  35.7%
+     :osssssss/        osssso+++.          QML                 23h 17m  [#######-----------------]  11.1%
+    /ossssssss/        +ssssooo/-          JavaScript          19h 38m  [######------------------]   9.4%
+  `/ossssso+/:-        -:/+osssso+-        Markdown            14h 37m  [#####-------------------]   7.0%
+ `+sso+:-`                 `.-/+oso:       Python               9h 10m  [###---------------------]   4.4%
 `++:.                           `-/+/    ────────────────────────────────────────────────────────────────
 .`                                 `/    AI Orchestration · 30D
-                                           Gemini          48.4k lines  [########################]  59.5%
-                                           Sonnet          13.3k lines  [#######-----------------]  16.4%
-                                           Opus            11.0k lines  [#####-------------------]  13.5%
-                                           Tencent Hy       4.0k lines  [##----------------------]   4.9%
-                                           DeepSeek         2.7k lines  [#-----------------------]   3.3%
-                                           Total           81.3k lines  ·  total generated
-                                           Tokens              196.05M  ·  175.48M input / 20.56M output
+                                           Gemini          41.9k lines  [########################]  56.0%
+                                           Sonnet          13.3k lines  [########----------------]  17.8%
+                                           Opus            11.0k lines  [######------------------]  14.6%
+                                           Tencent Hy       4.0k lines  [##----------------------]   5.3%
+                                           DeepSeek         2.7k lines  [##----------------------]   3.6%
+                                           Total           74.9k lines  ·  total generated
+                                           Tokens              181.68M  ·  162.36M input / 19.32M output
                                          ────────────────────────────────────────────────────────────────
                                          All-Time
-                                           Commits              6,205+  ·  32 (30D) · 62.5% night commits
+                                           Commits              6,207+  ·  34 (30D) · 64.7% night commits
                                            Repos              32 repos  ·  6 pub   · 26 priv   · 101.6 MiB
                                            LeetCode          91 solved  ·  76 Easy · 13 Medium ·   2 Hard
                                            Stack Overflow      471 rep  ·  1 Gold  · 5 Silver  · 8 Bronze
-                                           Spotify           5,368 hrs  ·  92,322 streams
+                                           Spotify           5,368 hrs  ·  92,325 streams
                                          ────────────────────────────────────────────────────────────────
                                            *scripting, device tuning, ricing & agent tasks
 ```
 
 ---
 
-> *"From an artistic standpoint, the best software comes from the realm of intuition."*  — Bob Carr
+> *"Programming is at least as difficult as developing a mathematical theory."*  — Daniel T. Barry
 
 ---
 
 <p align="center">
-  <code>sync: 2026-12-09 11:26 IST</code> &nbsp;·&nbsp; <code>next: ~11:26 IST</code><br>
+  <code>sync: 2026-12-10 15:17 IST</code> &nbsp;·&nbsp; <code>next: ~15:17 IST</code><br>
   <sub>Metrics reflect a fraction of total activity across tracked environments.<br>
   Copyright © 2020 - 2026 | Aditya Prasad S</sub><br><br>
   <a href="https://a.devh.in" rel="nofollow"><img alt="Hits" src="https://da.gd/track0" width="94"></a>
