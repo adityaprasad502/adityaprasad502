@@ -39,7 +39,7 @@ fun main() {
 <p align="center">
   <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/OS-Arch%20Linux-1793d1?logo=archlinux&logoColor=white" alt="Arch Linux"></a>
   <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Code%20Time-2%2C116%20hrs-f2c35c?logo=wakatime&logoColor=white" alt="Code Time"></a>
-  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Spotify-5%2C373%20hrs-1db954?logo=spotify&logoColor=white" alt="Spotify"></a>
+  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Spotify-5%2C375%20hrs-1db954?logo=spotify&logoColor=white" alt="Spotify"></a>
 </p>
 
 ```
@@ -78,19 +78,19 @@ fun main() {
                                            Repos              32 repos  ·  6 pub   · 26 priv   · 101.8 MiB
                                            LeetCode          91 solved  ·  76 Easy · 13 Medium ·   2 Hard
                                            Stack Overflow      471 rep  ·  1 Gold  · 5 Silver  · 8 Bronze
-                                           Spotify           5,373 hrs  ·  92,408 streams
+                                           Spotify           5,375 hrs  ·  92,426 streams
                                          ────────────────────────────────────────────────────────────────
                                            *scripting, device tuning, ricing & agent tasks
 ```
 
 ---
 
-> *"Make it work, make it right, make it fast."*  — Kent Beck
+> *"JavaScript is the world's most misunderstood programming language."*  — Douglas Crockford
 
 ---
 
 <p align="center">
-  <code>sync: 2026-12-12 16:44 IST</code> &nbsp;·&nbsp; <code>next: ~16:44 IST</code><br>
+  <code>sync: 2026-12-13 14:40 IST</code> &nbsp;·&nbsp; <code>next: ~14:40 IST</code><br>
   <sub>Metrics reflect a fraction of total activity across tracked environments.<br>
   Copyright © 2020 - 2026 | Aditya Prasad S</sub><br><br>
   <a href="https://a.devh.in" rel="nofollow"><img alt="Hits" src="https://da.gd/track0" width="94"></a>
