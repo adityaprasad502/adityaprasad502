@@ -49,20 +49,20 @@ fun main() {
                   -`                     pu94x@xoarch
                  .o+`                    ────────────
                 `ooo/                    OS              Arch Linux x86_64
-               `+oooo:                   Host            xoarch (172h 29m / 30D)
+               `+oooo:                   Host            xoarch (169h 58m / 30D)
               `+oooooo:                  Terminal        kitty (fish)
-              -+oooooo+:                 Editors         Antigravity (94h 52m · 55.0%)
-            `/:-:++oooo+:                                Claude Code (57h 19m · 33.2%)
-           `/++++/+++++++:                               OpenCode (13h 11m · 7.7%)
+              -+oooooo+:                 Editors         Antigravity (92h 29m · 54.4%)
+            `/:-:++oooo+:                                Claude Code (57h 19m · 33.7%)
+           `/++++/+++++++:                               OpenCode (13h 11m · 7.8%)
           `/++++++++++++++:              WM              Hyprland (Wayland) [riced]
          `/+++ooooooooooooo/`            Uptime          Since 2020 (tracked since 21st 2022)
         ./ooosssso++osssssso+`           ────────────────────────────────────────────────────────────────
        .oossssso-````/ossssss+`          30D Runtime
-      -osssssso.      :ssssssso.           AgentOps*           71h 23m  [########################]  41.4%
-     :osssssss/        osssso+++.          QML                 23h 01m  [########----------------]  13.3%
-    /ossssssss/        +ssssooo/-          JavaScript          19h 32m  [#######-----------------]  11.3%
-  `/ossssso+/:-        -:/+osssso+-        Python               7h 46m  [###---------------------]   4.5%
- `+sso+:-`                 `.-/+oso:       Markdown             6h 45m  [##----------------------]   3.9%
+      -osssssso.      :ssssssso.           AgentOps*           70h 26m  [########################]  41.4%
+     :osssssss/        osssso+++.          QML                 23h 01m  [########----------------]  13.6%
+    /ossssssss/        +ssssooo/-          JavaScript          19h 32m  [#######-----------------]  11.5%
+  `/ossssso+/:-        -:/+osssso+-        Python               7h 39m  [###---------------------]   4.5%
+ `+sso+:-`                 `.-/+oso:       JSON                 6h 35m  [##----------------------]   3.9%
 `++:.                           `-/+/    ────────────────────────────────────────────────────────────────
 .`                                 `/    AI Orchestration · 30D
                                            Claude          61.8k lines  [########################]  49.9%
@@ -71,7 +71,7 @@ fun main() {
                                            Opus            10.6k lines  [####--------------------]   8.6%
                                            Tencent Hy       3.6k lines  [#-----------------------]   2.9%
                                            Total          123.9k lines  ·  total generated
-                                           Tokens               62.93M  ·  54.89M input / 8.04M output
+                                           Tokens               60.75M  ·  52.86M input / 7.89M output
                                          ────────────────────────────────────────────────────────────────
                                          All-Time
                                            Commits              6,215+  ·  42 (30D) · 69.0% night commits
@@ -85,12 +85,12 @@ fun main() {
 
 ---
 
-> *"From an artistic standpoint, the best software comes from the realm of intuition."*  — Bob Carr
+> *"Sometimes it’s just easier to throw a system away, and start over."*  — Joseph Yoder
 
 ---
 
 <p align="center">
-  <code>sync: 2026-12-17 07:19 IST</code> &nbsp;·&nbsp; <code>next: ~07:19 IST</code><br>
+  <code>sync: 2026-12-18 06:17 IST</code> &nbsp;·&nbsp; <code>next: ~06:17 IST</code><br>
   <sub>Metrics reflect a fraction of total activity across tracked environments.<br>
   Copyright © 2020 - 2026 | Aditya Prasad S</sub><br><br>
   <a href="https://a.devh.in" rel="nofollow"><img alt="Hits" src="https://da.gd/track0" width="94"></a>
