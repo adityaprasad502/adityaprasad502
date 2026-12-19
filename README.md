@@ -38,8 +38,8 @@ fun main() {
 
 <p align="center">
   <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/OS-Arch%20Linux-1793d1?logo=archlinux&logoColor=white" alt="Arch Linux"></a>
-  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Code%20Time-2%2C117%20hrs-f2c35c?logo=wakatime&logoColor=white" alt="Code Time"></a>
-  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Spotify-5%2C385%20hrs-1db954?logo=spotify&logoColor=white" alt="Spotify"></a>
+  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Code%20Time-2%2C119%20hrs-f2c35c?logo=wakatime&logoColor=white" alt="Code Time"></a>
+  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Spotify-5%2C387%20hrs-1db954?logo=spotify&logoColor=white" alt="Spotify"></a>
 </p>
 
 ```
@@ -74,23 +74,23 @@ fun main() {
                                            Tokens               60.75M  ·  52.86M input / 7.89M output
                                          ────────────────────────────────────────────────────────────────
                                          All-Time
-                                           Commits              6,215+  ·  42 (30D) · 69.0% night commits
+                                           Commits              6,218+  ·  45 (30D) · 68.9% night commits
                                            Repos              32 repos  ·  6 pub   · 26 priv   · 101.8 MiB
                                            LeetCode          91 solved  ·  76 Easy · 13 Medium ·   2 Hard
                                            Stack Overflow      471 rep  ·  1 Gold  · 5 Silver  · 8 Bronze
-                                           Spotify           5,385 hrs  ·  92,598 streams
+                                           Spotify           5,387 hrs  ·  92,632 streams
                                          ────────────────────────────────────────────────────────────────
                                            *scripting, device tuning, ricing & agent tasks
 ```
 
 ---
 
-> *"Sometimes it’s just easier to throw a system away, and start over."*  — Joseph Yoder
+> *"Ruby is rubbish! PHP is phpantastic!"*  — Nikita Popov
 
 ---
 
 <p align="center">
-  <code>sync: 2026-12-18 06:17 IST</code> &nbsp;·&nbsp; <code>next: ~06:17 IST</code><br>
+  <code>sync: 2026-12-19 06:11 IST</code> &nbsp;·&nbsp; <code>next: ~06:11 IST</code><br>
   <sub>Metrics reflect a fraction of total activity across tracked environments.<br>
   Copyright © 2020 - 2026 | Aditya Prasad S</sub><br><br>
   <a href="https://a.devh.in" rel="nofollow"><img alt="Hits" src="https://da.gd/track0" width="94"></a>
