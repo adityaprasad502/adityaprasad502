@@ -38,8 +38,8 @@ fun main() {
 
 <p align="center">
   <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/OS-Arch%20Linux-1793d1?logo=archlinux&logoColor=white" alt="Arch Linux"></a>
-  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Code%20Time-2%2C134%20hrs-f2c35c?logo=wakatime&logoColor=white" alt="Code Time"></a>
-  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Spotify-5%2C393%20hrs-1db954?logo=spotify&logoColor=white" alt="Spotify"></a>
+  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Code%20Time-2%2C141%20hrs-f2c35c?logo=wakatime&logoColor=white" alt="Code Time"></a>
+  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Spotify-5%2C397%20hrs-1db954?logo=spotify&logoColor=white" alt="Spotify"></a>
 </p>
 
 ```
@@ -49,48 +49,48 @@ fun main() {
                   -`                     pu94x@xoarch
                  .o+`                    ────────────
                 `ooo/                    OS              Arch Linux x86_64
-               `+oooo:                   Host            xoarch (165h 32m / 30D)
+               `+oooo:                   Host            xoarch (164h 10m / 30D)
               `+oooooo:                  Terminal        kitty (fish)
-              -+oooooo+:                 Editors         Antigravity (87h 34m · 52.9%)
-            `/:-:++oooo+:                                Claude Code (55h 31m · 33.5%)
-           `/++++/+++++++:                               OpenCode (16h 27m · 9.9%)
+              -+oooooo+:                 Editors         Antigravity (88h 39m · 54.0%)
+            `/:-:++oooo+:                                Claude Code (54h 29m · 33.2%)
+           `/++++/+++++++:                               OpenCode (15h 01m · 9.1%)
           `/++++++++++++++:              WM              Hyprland (Wayland) [riced]
          `/+++ooooooooooooo/`            Uptime          Since 2020 (tracked since 21st 2022)
         ./ooosssso++osssssso+`           ────────────────────────────────────────────────────────────────
        .oossssso-````/ossssss+`          30D Runtime
-      -osssssso.      :ssssssso.           AgentOps*           77h 20m  [########################]  46.7%
-     :osssssss/        osssso+++.          QML                 23h 01m  [#######-----------------]  13.9%
-    /ossssssss/        +ssssooo/-          JavaScript          19h 32m  [######------------------]  11.8%
+      -osssssso.      :ssssssso.           AgentOps*           79h 56m  [########################]  48.7%
+     :osssssss/        osssso+++.          QML                 23h 01m  [#######-----------------]  14.0%
+    /ossssssss/        +ssssooo/-          JavaScript          19h 32m  [######------------------]  11.9%
   `/ossssso+/:-        -:/+osssso+-        Kotlin               5h 42m  [##----------------------]   3.5%
- `+sso+:-`                 `.-/+oso:       Python               5h 30m  [##----------------------]   3.3%
+ `+sso+:-`                 `.-/+oso:       Python               5h 29m  [##----------------------]   3.3%
 `++:.                           `-/+/    ────────────────────────────────────────────────────────────────
 .`                                 `/    AI Orchestration · 30D
-                                           Claude          61.8k lines  [########################]  50.6%
-                                           Sonnet          33.0k lines  [#############-----------]  27.0%
-                                           Gemini          10.6k lines  [####--------------------]   8.7%
-                                           Opus            10.6k lines  [####--------------------]   8.7%
-                                           Tencent Hy       3.4k lines  [#-----------------------]   2.8%
-                                           Total          122.1k lines  ·  total generated
-                                           Tokens               51.47M  ·  43.78M input / 7.69M output
+                                           Claude          61.8k lines  [########################]  51.9%
+                                           Sonnet          32.9k lines  [#############-----------]  27.6%
+                                           Opus            10.6k lines  [####--------------------]   8.9%
+                                           Gemini           8.1k lines  [###---------------------]   6.8%
+                                           Tencent Hy       3.0k lines  [#-----------------------]   2.5%
+                                           Total          119.1k lines  ·  total generated
+                                           Tokens               46.71M  ·  39.35M input / 7.36M output
                                          ────────────────────────────────────────────────────────────────
                                          All-Time
-                                           Commits              6,242+  ·  69 (30D) · 55.1% night commits
-                                           Repos              32 repos  ·  6 pub   · 26 priv   · 102.2 MiB
+                                           Commits              6,269+  ·  96 (30D) · 39.6% night commits
+                                           Repos              32 repos  ·  6 pub   · 26 priv   · 101.8 MiB
                                            LeetCode          91 solved  ·  76 Easy · 13 Medium ·   2 Hard
                                            Stack Overflow      471 rep  ·  1 Gold  · 5 Silver  · 8 Bronze
-                                           Spotify           5,393 hrs  ·  92,719 streams
+                                           Spotify           5,397 hrs  ·  92,778 streams
                                          ────────────────────────────────────────────────────────────────
                                            *scripting, device tuning, ricing & agent tasks
 ```
 
 ---
 
-> *"Testing can be a very effective way to show the presence of bugs, but it is hopelessly inadequate for showing their absence."*  — Edsger W. Dijkstra
+> *"Really, I'm not out to destroy Microsoft. That will just be a completely unintentional side effect."*  — Linus Torvalds
 
 ---
 
 <p align="center">
-  <code>sync: 2026-12-21 06:00 IST</code> &nbsp;·&nbsp; <code>next: ~06:00 IST</code><br>
+  <code>sync: 2026-12-22 08:14 IST</code> &nbsp;·&nbsp; <code>next: ~08:14 IST</code><br>
   <sub>Metrics reflect a fraction of total activity across tracked environments.<br>
   Copyright © 2020 - 2026 | Aditya Prasad S</sub><br><br>
   <a href="https://a.devh.in" rel="nofollow"><img alt="Hits" src="https://da.gd/track0" width="94"></a>
