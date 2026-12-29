@@ -38,8 +38,8 @@ fun main() {
 
 <p align="center">
   <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/OS-Arch%20Linux-1793d1?logo=archlinux&logoColor=white" alt="Arch Linux"></a>
-  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Code%20Time-2%2C196%20hrs-f2c35c?logo=wakatime&logoColor=white" alt="Code Time"></a>
-  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Spotify-5%2C433%20hrs-1db954?logo=spotify&logoColor=white" alt="Spotify"></a>
+  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Code%20Time-2%2C207%20hrs-f2c35c?logo=wakatime&logoColor=white" alt="Code Time"></a>
+  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Spotify-5%2C438%20hrs-1db954?logo=spotify&logoColor=white" alt="Spotify"></a>
 </p>
 
 ```
@@ -49,47 +49,46 @@ fun main() {
                   -`                     pu94x@xoarch
                  .o+`                    ────────────
                 `ooo/                    OS              Arch Linux x86_64
-               `+oooo:                   Host            xoarch (139h 56m / 30D)
+               `+oooo:                   Host            xoarch (143h 27m / 30D)
               `+oooooo:                  Terminal        kitty (fish)
-              -+oooooo+:                 Editors         Claude Code (63h 21m · 45.3%)
-            `/:-:++oooo+:                                Antigravity (62h 41m · 44.8%)
-           `/++++/+++++++:                               OpenCode (10h 46m · 7.7%)
+              -+oooooo+:                 Editors         Claude Code (72h 00m · 50.2%)
+            `/:-:++oooo+:                                Antigravity (57h 16m · 39.9%)
+           `/++++/+++++++:                               OpenCode (10h 59m · 7.7%)
           `/++++++++++++++:              WM              Hyprland (Wayland) [riced]
          `/+++ooooooooooooo/`            Uptime          Since 2020 (tracked since Jan 2022)
         ./ooosssso++osssssso+`           ────────────────────────────────────────────────────────────────
        .oossssso-````/ossssss+`          30D Runtime
-      -osssssso.      :ssssssso.           AgentOps*           75h 27m  [########################]  53.9%
-     :osssssss/        osssso+++.          JavaScript          20h 01m  [######------------------]  14.3%
-    /ossssssss/        +ssssooo/-          Java                15h 08m  [#####-------------------]  10.8%
-  `/ossssso+/:-        -:/+osssso+-        Markdown            10h 43m  [###---------------------]   7.7%
- `+sso+:-`                 `.-/+oso:       QML                  5h 17m  [##----------------------]   3.8%
+      -osssssso.      :ssssssso.           AgentOps*           69h 08m  [########################]  48.2%
+     :osssssss/        osssso+++.          Java                21h 21m  [#######-----------------]  14.9%
+    /ossssssss/        +ssssooo/-          JavaScript          20h 51m  [#######-----------------]  14.5%
+  `/ossssso+/:-        -:/+osssso+-        Markdown            12h 53m  [####--------------------]   9.0%
+ `+sso+:-`                 `.-/+oso:       QML                  5h 16m  [##----------------------]   3.7%
 `++:.                           `-/+/    ────────────────────────────────────────────────────────────────
 .`                                 `/    AI Orchestration · 30D
-                                           Sonnet          32.0k lines  [########################]  55.0%
-                                           Opus            18.4k lines  [##############----------]  31.6%
-                                           Claude           7.8k lines  [######------------------]  13.4%
-                                           Haiku               5 lines  [------------------------]   0.0%
-                                           Total           58.2k lines  ·  total generated
-                                           Tokens               54.55M  ·  44.34M input / 10.21M output
+                                           Sonnet          34.5k lines  [########################]  59.7%
+                                           Opus            21.5k lines  [###############---------]  37.2%
+                                           Claude           1.8k lines  [#-----------------------]   3.1%
+                                           Total           57.8k lines  ·  total generated
+                                           Tokens               62.17M  ·  50.44M input / 11.73M output
                                          ────────────────────────────────────────────────────────────────
                                          All-Time
-                                           Commits              6,616+  ·  344 (30D) · 30.5% night commits
-                                           Repos              34 repos  ·  8 pub   · 26 priv   · 108.0 MiB
+                                           Commits              6,649+  ·  319 (30D) · 27.0% night commits
+                                           Repos              34 repos  ·  8 pub   · 26 priv   · 108.4 MiB
                                            LeetCode          91 solved  ·  76 Easy · 13 Medium ·   2 Hard
                                            Stack Overflow      471 rep  ·  1 Gold  · 5 Silver  · 8 Bronze
-                                           Spotify           5,433 hrs  ·  93,350 streams
+                                           Spotify           5,438 hrs  ·  93,440 streams
                                          ────────────────────────────────────────────────────────────────
                                            *scripting, device tuning, ricing & agent tasks
 ```
 
 ---
 
-> *"A skilled programmer is like a poet who can put into words those ideas that others find inexpressible."*  — Danny Hillis
+> *"Humanity is acquiring all the right technology for all the wrong reasons."*  — Buckminster Fuller
 
 ---
 
 <p align="center">
-  <code>sync: 2026-12-28 06:51 IST</code> &nbsp;·&nbsp; <code>next: ~06:51 IST</code><br>
+  <code>sync: 2026-12-29 09:16 IST</code> &nbsp;·&nbsp; <code>next: ~09:16 IST</code><br>
   <sub>Metrics reflect a fraction of total activity across tracked environments.<br>
   Copyright © 2020 - 2026 | Aditya Prasad S</sub><br><br>
   <a href="https://a.devh.in" rel="nofollow"><img alt="Hits" src="https://da.gd/track0" width="94"></a>
