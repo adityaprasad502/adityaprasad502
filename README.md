@@ -38,8 +38,8 @@ fun main() {
 
 <p align="center">
   <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/OS-Arch%20Linux-1793d1?logo=archlinux&logoColor=white" alt="Arch Linux"></a>
-  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Code%20Time-2%2C224%20hrs-f2c35c?logo=wakatime&logoColor=white" alt="Code Time"></a>
-  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Spotify-5%2C449%20hrs-1db954?logo=spotify&logoColor=white" alt="Spotify"></a>
+  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Code%20Time-2%2C226%20hrs-f2c35c?logo=wakatime&logoColor=white" alt="Code Time"></a>
+  <a href="https://a.devh.in" rel="nofollow"><img src="https://img.shields.io/badge/Spotify-5%2C451%20hrs-1db954?logo=spotify&logoColor=white" alt="Spotify"></a>
 </p>
 
 ```
@@ -49,45 +49,45 @@ fun main() {
                   -`                     pu94x@xoarch
                  .o+`                    ────────────
                 `ooo/                    OS              Arch Linux x86_64
-               `+oooo:                   Host            xoarch (133h 02m / 30D)
+               `+oooo:                   Host            xoarch (137h 26m / 30D)
               `+oooooo:                  Terminal        kitty (fish)
-              -+oooooo+:                 Editors         Claude Code (66h 35m · 50.0%)
-            `/:-:++oooo+:                                Antigravity (54h 03m · 40.6%)
-           `/++++/+++++++:                               OpenCode (9h 26m · 7.1%)
+              -+oooooo+:                 Editors         Claude Code (74h 08m · 53.9%)
+            `/:-:++oooo+:                                Antigravity (51h 26m · 37.4%)
+           `/++++/+++++++:                               OpenCode (9h 00m · 6.5%)
           `/++++++++++++++:              WM              Hyprland (Wayland) [riced]
          `/+++ooooooooooooo/`            Uptime          Since 2020 (tracked since Jan 2022)
         ./ooosssso++osssssso+`           ────────────────────────────────────────────────────────────────
        .oossssso-````/ossssss+`          30D Runtime
-      -osssssso.      :ssssssso.           AgentOps*           66h 18m  [########################]  49.8%
-     :osssssss/        osssso+++.          Java                33h 52m  [############------------]  25.5%
-    /ossssssss/        +ssssooo/-          Markdown            14h 33m  [#####-------------------]  10.9%
-  `/ossssso+/:-        -:/+osssso+-        QML                  5h 49m  [##----------------------]   4.4%
- `+sso+:-`                 `.-/+oso:       JavaScript           2h 29m  [#-----------------------]   1.9%
+      -osssssso.      :ssssssso.           AgentOps*           62h 43m  [########################]  45.6%
+     :osssssss/        osssso+++.          Java                36h 32m  [##############----------]  26.6%
+    /ossssssss/        +ssssooo/-          Markdown            17h 37m  [#######-----------------]  12.8%
+  `/ossssso+/:-        -:/+osssso+-        QML                  5h 49m  [##----------------------]   4.2%
+ `+sso+:-`                 `.-/+oso:       Python               3h 03m  [#-----------------------]   2.2%
 `++:.                           `-/+/    ────────────────────────────────────────────────────────────────
 .`                                 `/    AI Orchestration · 30D
-                                           Sonnet          28.2k lines  [########################]  53.0%
-                                           Opus            25.0k lines  [#####################---]  47.0%
-                                           Total           53.3k lines  ·  total generated
-                                           Tokens               66.12M  ·  54.04M input / 12.08M output
+                                           Sonnet          32.5k lines  [########################]  55.0%
+                                           Opus            26.6k lines  [####################----]  45.0%
+                                           Total           59.2k lines  ·  total generated
+                                           Tokens               70.87M  ·  57.66M input / 13.20M output
                                          ────────────────────────────────────────────────────────────────
                                          All-Time
-                                           Commits              6,722+  ·  308 (30D) · 29.2% night commits
-                                           Repos              34 repos  ·  8 pub   · 26 priv   · 109.5 MiB
+                                           Commits              6,735+  ·  304 (30D) · 26.0% night commits
+                                           Repos              34 repos  ·  8 pub   · 26 priv   · 110.3 MiB
                                            LeetCode          91 solved  ·  76 Easy · 13 Medium ·   2 Hard
                                            Stack Overflow      471 rep  ·  1 Gold  · 5 Silver  · 8 Bronze
-                                           Spotify           5,449 hrs  ·  93,601 streams
+                                           Spotify           5,451 hrs  ·  93,638 streams
                                          ────────────────────────────────────────────────────────────────
                                            *scripting, device tuning, ricing & agent tasks
 ```
 
 ---
 
-> *"Don't worry about anything. Just do what you can and be the best you can be."*  — Douglas Crockford
+> *"The beginning of wisdom for a programmer is to recognize the difference between getting his program to work and getting it right."*  — Michael A. Jackson
 
 ---
 
 <p align="center">
-  <code>sync: 2027-01-01 07:27 IST</code> &nbsp;·&nbsp; <code>next: ~07:27 IST</code><br>
+  <code>sync: 2027-01-02 04:10 IST</code> &nbsp;·&nbsp; <code>next: ~04:10 IST</code><br>
   <sub>Metrics reflect a fraction of total activity across tracked environments.<br>
   Copyright © 2020 - 2027 | Aditya Prasad S</sub><br><br>
   <a href="https://a.devh.in" rel="nofollow"><img alt="Hits" src="https://da.gd/track0" width="94"></a>
